@@ -1,0 +1,30 @@
+{
+  "frame_size": {
+    "width": 1280,
+    "height": 720
+  },
+  "roi_polygon": [
+    [290, 250],
+    [760, 250],
+    [1265, 530],
+    [1265, 705],
+    [15, 705],
+    [15, 530]
+  ],
+  "counting_lines": [
+    {
+      "name": "Southbound",
+      "p1": [80, 470],
+      "p2": [640, 470],
+      "positive_label": "Inbound",
+      "negative_label": "Wrong-Way"
+    },
+    {
+      "name": "Northbound",
+      "p1": [1220, 470],
+      "p2": [690, 470],
+      "positive_label": "Outbound",
+      "negative_label": "Wrong-Way"
+    }
+  ]
+}

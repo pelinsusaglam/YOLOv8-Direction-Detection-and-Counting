@@ -1,0 +1,26 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Model weights and runtime outputs
+*.pt
+*.onnx
+*.engine
+runs/
+output/
+
+# Sample/local videos (download instructions provided in README)
+inference/*.mp4
+inference/*.avi
+inference/*.mov
+inference/*.mkv
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
